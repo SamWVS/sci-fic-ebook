@@ -345,7 +345,7 @@
     clearTimeout(hideTimeout);
     hideTimeout = setTimeout(() => {
       showArrow();
-    }, 900);
+    }, 250);
   }, { passive: true });
 
   // 2. Quando um botão de compra aparece → esconde por 1,5s
@@ -362,7 +362,7 @@
         setTimeout(() => {
           isTemporarilyHidden = false;
           showArrow();
-        }, 1500);
+        }, 250);
       }
     });
   }, {
